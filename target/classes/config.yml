@@ -1,0 +1,10 @@
+spawn: {}
+homes: {}
+
+database:
+  host: "localhost"
+  port: 5432
+  name: "minecraft"
+  user: "postgres"
+  password: "master"
+  ssl: false

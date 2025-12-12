@@ -1,0 +1,16 @@
+org\example\PluginSpigot\pluginPaper\utility\coinsystem\CoinsCommand.class
+org\example\PluginSpigot\pluginPaper\utility\GUI\MenuListener.class
+org\example\PluginSpigot\pluginPaper\utility\coinsystem\CoinsService.class
+org\example\PluginSpigot\pluginPaper\utility\BackCommand.class
+org\example\PluginSpigot\pluginPaper\utility\HomeCommand.class
+org\example\PluginSpigot\pluginPaper\utility\coinsystem\PayCommand.class
+org\example\PluginSpigot\pluginPaper\utility\GUI\MenuCommand.class
+org\example\PluginSpigot\pluginPaper\Hello\HelloCommand.class
+org\example\PluginSpigot\pluginPaper\utility\SpawnCommand.class
+org\example\PluginSpigot\pluginPaper\utility\SetHomeCommand.class
+org\example\PluginSpigot\pluginPaper\utility\UtilityPlugin.class
+org\example\PluginSpigot\pluginPaper\utility\BackListener.class
+org\example\PluginSpigot\pluginPaper\utility\SetSpawnCommand.class
+org\example\PluginSpigot\pluginPaper\utility\coinsystem\AddCoinsCommand.class
+org\example\PluginSpigot\pluginPaper\Hello\JoinListener.class
+org\example\PluginSpigot\pluginPaper\Hello\pluginPaper.class

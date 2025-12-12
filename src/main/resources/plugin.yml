@@ -1,0 +1,50 @@
+name: PluginPaper
+version: '1.0-SNAPSHOT'
+main: org.example.PluginSpigot.pluginPaper.utility.UtilityPlugin
+api-version: '1.21'
+
+commands:
+  hello:
+    description: Sag Hallo!
+    usage: /hello
+
+  spawn:
+    description: Teleportiert dich zum globalen Spawn
+    usage: /spawn
+    permission: utility.spawn.use
+
+  setspawn:
+    description: Setzt den globalen Spawnpunkt
+    usage: /setspawn
+    permission: utility.spawn.set
+
+  home:
+    description: Teleportiert dich zu deinem Home
+    usage: /home
+    permission: utility.home.use
+
+  sethome:
+    description: Setzt dein Home
+    usage: /sethome
+    permission: utility.home.set
+
+  back:
+    description: Teleportiert dich zur letzten Position
+    usage: /back
+    permission: utility.back.use
+
+  menu:
+    description: Öffnet ein Beispiel-Menü
+    usage: /menu
+    permission: utility.menu
+
+  coins:
+    description: Zeigt deinen Kontostand
+    usage: /coins
+  addcoins:
+    description: Fügt einem Spieler Coins hinzu
+    usage: /addcoins <Spieler> <Betrag>
+    permission: utility.coins.add
+  pay:
+    description: Überweist Coins an einen Spieler
+    usage: /pay <Spieler> <Betrag>
